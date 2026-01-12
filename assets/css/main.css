@@ -1,7 +1,43 @@
-/* Basic starter styles for My Theme */
-:root{--max-width:1100px}
-body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222}
-.site-header{background:#f5f5f5;padding:1rem}
+/* Basic starter styles for My Theme — use system fonts and follow OS settings */
+:root{
+	--max-width:1100px;
+	--bg: #ffffff;
+	--text: #1c1c1e;
+	--muted: #6b6b6b;
+	--accent: #0a84ff;
+	--surface: #f6f6f7;
+}
+
+/* System font stack to mimic macOS native look */
+html,body{font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";}
+
+body{margin:0;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+
+/* Color scheme support; browsers that honor prefers-color-scheme will switch variables */
+@media (prefers-color-scheme: dark){
+	:root{
+		--bg: #0b0b0c;
+		--text: #e7e7e8;
+		--muted: #9b9b9b;
+		--accent: #0a84ff;
+		--surface: #141416;
+		color-scheme: dark;
+	}
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce){
+	:root{--reduce-motion: 1}
+	*{transition-duration:0 !important;animation-duration:0 !important;animation-iteration-count:1 !important}
+}
+
+.site-header{background:var(--surface);padding:1rem;border-bottom:1px solid rgba(0,0,0,0.06)}
 .site-branding a{font-weight:700;text-decoration:none;color:inherit}
 .site-main{max-width:var(--max-width);margin:1rem auto;padding:0 1rem}
-.site-footer{background:#fafafa;padding:1rem;text-align:center;margin-top:2rem}
+.site-footer{background:transparent;padding:1rem;text-align:center;margin-top:2rem;color:var(--muted)}
+
+/* Accent color use for interactive controls */
+a,button,input[type="submit"],.button{color:var(--accent)}
+
+/* Generic card surface styling to show use of variables */
+.card{background:var(--surface);border-radius:8px;padding:1rem;border:1px solid rgba(0,0,0,0.04)}
