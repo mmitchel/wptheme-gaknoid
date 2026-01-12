@@ -1,0 +1,7 @@
+/* Basic starter styles for My Theme */
+:root{--max-width:1100px}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222}
+.site-header{background:#f5f5f5;padding:1rem}
+.site-branding a{font-weight:700;text-decoration:none;color:inherit}
+.site-main{max-width:var(--max-width);margin:1rem auto;padding:0 1rem}
+.site-footer{background:#fafafa;padding:1rem;text-align:center;margin-top:2rem}

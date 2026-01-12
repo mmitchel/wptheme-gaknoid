@@ -1,0 +1,39 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.js
+
+# Composer
+vendor/
+composer.lock
+
+# Build / cache
+dist/
+build/
+.cache/
+.sass-cache/
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+
+# Logs and env
+*.log
+.env
+.env.*
+
+# Misc
+*.sql
+*.sql.gz
+*.iml
